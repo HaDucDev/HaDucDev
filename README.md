@@ -4,8 +4,6 @@
 # 💻 Tech Stack
 
 > **Backend-focused Full-stack Developer**  
-> Primarily working with **Java, Spring Boot, REST APIs, and relational databases**,  
-> with experience building complete web applications using **React and TypeScript**.
 
 ## 🔥 Core Backend Stack
 
