@@ -62,6 +62,18 @@
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HaDucDev&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+# 📊 GitHub Stats
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HaDucDev&theme=radical"
+    alt="GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HaDucDev&theme=radical"
+    alt="Top Languages"
+    height="180"
+  />
+</p>
 
